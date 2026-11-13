@@ -1,0 +1,45 @@
+# Lead Generation & Cold Email Pipeline Configuration
+
+niche: "b2b_saas" # e.g., dental_clinics, interior_designers, b2b_saas
+
+cities:
+  - "Delhi"
+  - "Noida"
+  - "Gurugram"
+  - "Ghaziabad"
+  - "Faridabad"
+
+keywords:
+  - "software development"
+  - "it services"
+  - "tech consulting"
+
+offer: "We help B2B businesses scale their outbound pipeline with automated qualification and zero ad spend."
+
+# Daily send caps ramped by week
+send_caps:
+  week_1:
+    new_leads_per_day: 10
+    max_total_sends_per_day: 20
+  week_2:
+    new_leads_per_day: 20
+    max_total_sends_per_day: 50
+  week_3:
+    new_leads_per_day: 35
+    max_total_sends_per_day: 100
+  week_4_onward:
+    new_leads_per_day: 50
+    max_total_sends_per_day: 150
+
+# Follow-up schedule (days after initial send)
+followups:
+  first_followup_days: 3
+  second_followup_days: 7
+  close_no_response_days: 14
+
+# Quiet hours and sending windows (IST)
+quiet_hours:
+  timezone: "Asia/Kolkata"
+  sending_window_start: "10:00"
+  sending_window_end: "17:00"
+  pause_on_weekends: true
