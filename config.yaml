@@ -1,5 +1,7 @@
 # Lead Generation & Cold Email Pipeline Configuration
 
+gemini_model: "gemini-3.5-flash-lite"
+
 niche: "b2b_saas" # e.g., dental_clinics, interior_designers, b2b_saas
 
 cities:
