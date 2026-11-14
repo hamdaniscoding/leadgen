@@ -4,19 +4,49 @@ gemini_model: "gemini-3.5-flash-lite"
 
 niche: "b2b_saas" # e.g., dental_clinics, interior_designers, b2b_saas
 
+# Cities in priority order
 cities:
-  - "Delhi"
-  - "Noida"
-  - "Gurugram"
-  - "Ghaziabad"
-  - "Faridabad"
+  - "Ghaziabad" # priority 1
+  - "Noida"     # priority 2
+  - "Delhi"     # priority 3
+  # - "Gurgaon"
+  # - "Faridabad"
+  # - "Greater Noida"
+
+# Categories mapped to OSM tags (editable in config)
+categories:
+  cafe:
+    - "amenity=cafe"
+  real_estate:
+    - "office=estate_agent"
+  play_area:
+    - "leisure=indoor_play"
+    - "leisure=amusement_arcade"
+    - "leisure=trampoline_park"
+
+# Blocklist of chains/brands to filter out
+chain_blocklist:
+  - "Starbucks"
+  - "Cafe Coffee Day"
+  - "Barista"
+  - "Costa"
+  - "Third Wave Coffee"
+  - "Blue Tokai"
+  - "Chaayos"
+  - "Haldiram's"
+  - "McDonald's"
+  - "Domino's"
+  - "KFC"
+  - "Burger King"
+  - "Subway"
+  - "Theobroma"
 
 keywords:
   - "software development"
   - "it services"
   - "tech consulting"
 
-offer: "We help B2B businesses scale their outbound pipeline with automated qualification and zero ad spend."
+offer: "UGC-style video content (shooting and editing), Meta ads, and full digital marketing strategy for local businesses"
 
 # Daily send caps ramped by week
 send_caps:
